@@ -1,16 +1,16 @@
 class CodexRouter < Formula
   desc "Choose a Codex worker model and reasoning effort for each prompt"
   homepage "https://github.com/zpresende/codex-router"
-  version "1.5.0"
+  version "1.6.0"
   license "MIT"
 
   on_arm do
-    url "https://github.com/zpresende/codex-router/releases/download/v1.5.0/codex-router-darwin-arm64.gz"
-    sha256 "9d9c2903eb72c2d83b2f90613659f8829c7c55ea382a1606a3f487d3045ee0f7"
+    url "https://github.com/zpresende/codex-router/releases/download/v1.6.0/codex-router-darwin-arm64.gz"
+    sha256 "914d770c14bff8a4677421195ca2535421ed9830d3130592a7888abe885e4f5d"
   end
   on_intel do
-    url "https://github.com/zpresende/codex-router/releases/download/v1.5.0/codex-router-darwin-x64.gz"
-    sha256 "29ca81192a869592a4674f1b63680bef7f189d1946168718325790fec473d622"
+    url "https://github.com/zpresende/codex-router/releases/download/v1.6.0/codex-router-darwin-x64.gz"
+    sha256 "6d6b07c54e9d08d3b5f237ba2c0a09ffb55a653777b8ffc7e7f191b488f1caa0"
   end
 
   depends_on :macos
